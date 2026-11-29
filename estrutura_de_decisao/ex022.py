@@ -2,24 +2,27 @@
 
 
 while True:
-    numero = int(input("Digite um número: "))
+    try:
+        numero = int(input("Digite um número: "))
 
-    if numero % 2 == 0:
-        print(f"O número {numero} é PAR.")
-    else:
-        print(f"O número {numero} é ÍMPAR.")
+        if numero % 2 == 0:
+            print(f"O número {numero} é PAR.")
+        else:
+            print(f"O número {numero} é ÍMPAR.")
 
-    while True:
-        continuar = (
-            input("Deseja verificar outro número? [S] ou [N]: ")
-            .strip()
-            .upper()
-        )
+        while True:
+            continuar = (
+                input("Deseja verificar outro número? [S] ou [N]: ")
+                .strip()
+                .upper()
+            )
 
-        if continuar in ("S", "N"):
+            if continuar in ("S", "N"):
+                break
+            print("Informe S ou N")
+
+        if continuar == "N":
+            print("Encerrando...")
             break
-        print("Informe S ou N")
-
-    if continuar == "N":
-        print("Encerrando...")
-        break
+    except ValueError:
+        print("Valor inválido.")
