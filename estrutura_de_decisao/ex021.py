@@ -27,10 +27,11 @@ while True:
         notas_5 = resto // 5
         notas_1 = resto % 5
 
-        print(f'O valor desejado para saque é de R${valor_saque:.2f}. Serão '
-              f'{notas_100} notas de 100, {notas_50} notas de 50, {notas_10} notas '
-              f'de 10, {notas_5} notas de 5 e {notas_1} notas de 1.')
-
+        print(
+            f"O valor desejado para saque é de R${valor_saque:.2f}. Serão "
+            f"{notas_100} notas de 100, {notas_50} notas de 50, {notas_10} notas "
+            f"de 10, {notas_5} notas de 5 e {notas_1} notas de 1."
+        )
 
         while True:
             continuar = input("Deseja continuar? S/N: ").strip().upper()
@@ -41,8 +42,5 @@ while True:
             print("Encerrando")
             break
 
-
-
     except ValueError:
         print("Valor inválido.")
-
